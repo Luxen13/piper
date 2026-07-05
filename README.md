@@ -1,7 +1,7 @@
 ## Piper - preprocessing for transcriptome-wide RNA modification analysis using Nanopore sequencing
 Piper is a preprocessing pipeline developed as part of a master's thesis on transcriptome-wide RNA modification analysis from nanopore direct RNA sequencing.
 It produces aligned BAM files, gene & transcript expression quantifications as count matrices and per-site RNA modification pileups as BED files. 
-Further NanoComp is used to provide a QC stats. 
+Further NanoComp is used to provide QC stats. 
 ## Overview
 
 ![alt text](misc/image.png)
